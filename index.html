@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KavehHUD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene">
+    <section class="hud">
+      <div class="hud-top">
+        <div class="brand"><span class="brand-mark">K</span>KAVEH<span class="brand-accent">HUD</span></div>
+        <div class="live"><i></i> LIVE</div>
+      </div>
+
+      <div class="metrics">
+
+        <article class="metric fps">
+          <div class="metric-heading">
+            <span class="label">FPS</span>
+            <span class="value"><b id="fps">120</b></span>
+            <span class="unit">FRAME RATE</span>
+          </div>
+          <div class="sparkline">
+            <svg viewBox="0 0 220 36" preserveAspectRatio="none">
+              <path id="fps-area" d="" />
+              <path id="fps-line" d="" />
+            </svg>
+          </div>
+          <div class="bottom-note"><span>PERFORMANCE</span><span id="fps-state">EXCELLENT</span></div>
+        </article>
+
+        <article class="metric frame">
+          <div class="metric-heading">
+            <span class="label">FRAME TIME</span>
+            <span class="value"><b id="frame">8.3</b><small>ms</small></span>
+          </div>
+          <div class="frame-bars" id="frame-bars">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <div class="bottom-note"><span>RENDER TIME</span><span class="cyan">REAL TIME</span></div>
+        </article>
+
+        <article class="metric ram">
+          <div class="metric-heading">
+            <span class="label">RAM</span>
+            <span class="value"><b id="ram">1.2</b><small>GB</small></span>
+          </div>
+          <div class="ring-row">
+            <div class="ring" id="ram-ring"><div class="ring-center"><b id="ram-percent">60%</b></div></div>
+            <div class="ring-info"><span>MEMORY</span><strong id="ram-max">2.0 GB</strong><small>ALLOCATED</small></div>
+          </div>
+          <div class="bottom-note"><span>JAVA MEMORY</span><span class="green">ACTIVE</span></div>
+        </article>
+
+        <article class="metric entities">
+          <div class="metric-heading">
+            <span class="label">ENTITIES</span>
+            <span class="value"><b id="entities">24</b></span>
+          </div>
+          <div class="entity-wave" id="entity-wave">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <div class="bottom-note"><span>NEARBY COUNT</span><span class="purple">SCANNING</span></div>
+        </article>
+
+        <article class="metric chunks">
+          <div class="metric-heading">
+            <span class="label">CHUNKS</span>
+            <span class="value"><b id="chunks">196</b></span>
+          </div>
+          <div class="ring-row">
+            <div class="ring" id="chunk-ring"><div class="ring-center"><b id="chunk-percent">76%</b></div></div>
+            <div class="ring-info"><span>WORLD</span><strong>LOADED</strong><small>CLIENT AREA</small></div>
+          </div>
+          <div class="bottom-note"><span>LOADED CHUNKS</span><span class="orange">ACTIVE</span></div>
+        </article>
+
+        <article class="metric ping">
+          <div class="metric-heading">
+            <span class="label">PING</span>
+            <span class="value"><b id="ping">42</b><small>ms</small></span>
+          </div>
+          <div class="ping-visual">
+            <div class="ping-orbit orbit-one"></div>
+            <div class="ping-orbit orbit-two"></div>
+            <div class="ping-core"></div>
+          </div>
+          <div class="bottom-note"><span>NETWORK</span><span id="ping-state" class="green">CONNECTED</span></div>
+        </article>
+
+      </div>
+
+      <div class="hud-footer">
+        <span>KAVEHHUD ENGINE</span>
+        <span>MONITORING SYSTEM <i></i></span>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
